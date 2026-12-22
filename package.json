@@ -1,0 +1,250 @@
+{
+  "name": "@sitepong/fastnode",
+  "version": "0.3.2",
+  "description": "A complete Node.js/TypeScript port of Fastlane — iOS & Android build automation, code signing, and app distribution",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "fastnode": "./bin/fastnode.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sitepong/fastnode.git"
+  },
+  "homepage": "https://github.com/sitepong/fastnode#readme",
+  "bugs": {
+    "url": "https://github.com/sitepong/fastnode/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./client": {
+      "types": "./dist/client/index.d.ts",
+      "import": "./dist/client/index.mjs",
+      "require": "./dist/client/index.cjs"
+    },
+    "./cert": {
+      "types": "./dist/cert/index.d.ts",
+      "import": "./dist/cert/index.mjs",
+      "require": "./dist/cert/index.cjs"
+    },
+    "./sigh": {
+      "types": "./dist/sigh/index.d.ts",
+      "import": "./dist/sigh/index.mjs",
+      "require": "./dist/sigh/index.cjs"
+    },
+    "./match": {
+      "types": "./dist/match/index.d.ts",
+      "import": "./dist/match/index.mjs",
+      "require": "./dist/match/index.cjs"
+    },
+    "./produce": {
+      "types": "./dist/produce/index.d.ts",
+      "import": "./dist/produce/index.mjs",
+      "require": "./dist/produce/index.cjs"
+    },
+    "./pilot": {
+      "types": "./dist/pilot/index.d.ts",
+      "import": "./dist/pilot/index.mjs",
+      "require": "./dist/pilot/index.cjs"
+    },
+    "./deliver": {
+      "types": "./dist/deliver/index.d.ts",
+      "import": "./dist/deliver/index.mjs",
+      "require": "./dist/deliver/index.cjs"
+    },
+    "./privacy": {
+      "types": "./dist/privacy/index.d.ts",
+      "import": "./dist/privacy/index.mjs",
+      "require": "./dist/privacy/index.cjs"
+    },
+    "./review": {
+      "types": "./dist/review/index.d.ts",
+      "import": "./dist/review/index.mjs",
+      "require": "./dist/review/index.cjs"
+    },
+    "./pem": {
+      "types": "./dist/pem/index.d.ts",
+      "import": "./dist/pem/index.mjs",
+      "require": "./dist/pem/index.cjs"
+    },
+    "./gym": {
+      "types": "./dist/gym/index.d.ts",
+      "import": "./dist/gym/index.mjs",
+      "require": "./dist/gym/index.cjs"
+    },
+    "./gradle": {
+      "types": "./dist/gradle/index.d.ts",
+      "import": "./dist/gradle/index.mjs",
+      "require": "./dist/gradle/index.cjs"
+    },
+    "./playstore": {
+      "types": "./dist/playstore/index.d.ts",
+      "import": "./dist/playstore/index.mjs",
+      "require": "./dist/playstore/index.cjs"
+    },
+    "./scan": {
+      "types": "./dist/scan/index.d.ts",
+      "import": "./dist/scan/index.mjs",
+      "require": "./dist/scan/index.cjs"
+    },
+    "./snapshot": {
+      "types": "./dist/snapshot/index.d.ts",
+      "import": "./dist/snapshot/index.mjs",
+      "require": "./dist/snapshot/index.cjs"
+    },
+    "./trainer": {
+      "types": "./dist/trainer/index.d.ts",
+      "import": "./dist/trainer/index.mjs",
+      "require": "./dist/trainer/index.cjs"
+    },
+    "./precheck": {
+      "types": "./dist/precheck/index.d.ts",
+      "import": "./dist/precheck/index.mjs",
+      "require": "./dist/precheck/index.cjs"
+    },
+    "./frameit": {
+      "types": "./dist/frameit/index.d.ts",
+      "import": "./dist/frameit/index.mjs",
+      "require": "./dist/frameit/index.cjs"
+    },
+    "./xcode": {
+      "types": "./dist/xcode/index.d.ts",
+      "import": "./dist/xcode/index.mjs",
+      "require": "./dist/xcode/index.cjs"
+    },
+    "./actions": {
+      "types": "./dist/actions/index.d.ts",
+      "import": "./dist/actions/index.mjs",
+      "require": "./dist/actions/index.cjs"
+    },
+    "./lane": {
+      "types": "./dist/lane/index.d.ts",
+      "import": "./dist/lane/index.mjs",
+      "require": "./dist/lane/index.cjs"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.mjs",
+      "require": "./dist/core/index.cjs"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "client": [
+        "./dist/client/index.d.ts"
+      ],
+      "cert": [
+        "./dist/cert/index.d.ts"
+      ],
+      "sigh": [
+        "./dist/sigh/index.d.ts"
+      ],
+      "match": [
+        "./dist/match/index.d.ts"
+      ],
+      "produce": [
+        "./dist/produce/index.d.ts"
+      ],
+      "pilot": [
+        "./dist/pilot/index.d.ts"
+      ],
+      "deliver": [
+        "./dist/deliver/index.d.ts"
+      ],
+      "pem": [
+        "./dist/pem/index.d.ts"
+      ],
+      "gym": [
+        "./dist/gym/index.d.ts"
+      ],
+      "gradle": [
+        "./dist/gradle/index.d.ts"
+      ],
+      "playstore": [
+        "./dist/playstore/index.d.ts"
+      ],
+      "scan": [
+        "./dist/scan/index.d.ts"
+      ],
+      "snapshot": [
+        "./dist/snapshot/index.d.ts"
+      ],
+      "trainer": [
+        "./dist/trainer/index.d.ts"
+      ],
+      "precheck": [
+        "./dist/precheck/index.d.ts"
+      ],
+      "frameit": [
+        "./dist/frameit/index.d.ts"
+      ],
+      "xcode": [
+        "./dist/xcode/index.d.ts"
+      ],
+      "actions": [
+        "./dist/actions/index.d.ts"
+      ],
+      "lane": [
+        "./dist/lane/index.d.ts"
+      ],
+      "core": [
+        "./dist/core/index.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "fastlane",
+    "ios",
+    "android",
+    "code-signing",
+    "testflight",
+    "app-store",
+    "provisioning",
+    "certificates",
+    "xcode",
+    "build-automation"
+  ],
+  "author": "SitePong",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@peculiar/x509": "^1.12.3",
+    "commander": "^13.1.0",
+    "emoji-regex": "^10.3.0",
+    "jose": "^6.0.11",
+    "node-forge": "^1.4.0",
+    "plist": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/node-forge": "^1.3.11",
+    "@types/plist": "^3.0.5",
+    "@vitest/coverage-v8": "^1.6.1",
+    "tsup": "^8.0.1",
+    "typescript": "^5.7.2",
+    "vitest": "^1.0.0"
+  }
+}
